@@ -1,0 +1,7 @@
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\bin\Debug\kt4.exe.config
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\bin\Debug\kt4.exe
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\bin\Debug\kt4.pdb
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\obj\Debug\kt4.csproj.AssemblyReference.cache
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\obj\Debug\kt4.csproj.CoreCompileInputs.cache
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\obj\Debug\kt4.exe
+C:\Users\Adm\OneDrive\Desktop\практика\kt4\kt4\obj\Debug\kt4.pdb
